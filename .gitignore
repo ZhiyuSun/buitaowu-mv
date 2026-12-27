@@ -1,0 +1,12 @@
+# 歌曲、歌词和成片不进仓库
+assets/*
+!assets/README.md
+build/
+out/
+*.mp3
+*.wav
+*.lrc
+*.mp4
+__pycache__/
+.venv/
+.DS_Store
